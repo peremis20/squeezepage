@@ -1,57 +1,59 @@
-
 export const COLORS = {
-  primary: 'bg-[#2563EB]',
-  primaryHover: 'hover:bg-[#1D4ED8]',
-  secondary: 'bg-slate-100',
-  textMain: 'text-slate-900',
-  textMuted: 'text-slate-600',
-  accent: 'text-[#2563EB]',
-  brand: 'text-[#2563EB]'
+  primary: '#6366F1',
+  primaryLight: '#818CF8',
+  primaryDark: '#4F46E5',
+  success: '#10B981',
+  warning: '#F59E0B',
+  danger: '#EF4444',
+  info: '#3B82F6',
 };
 
-export const SPREADSHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbypwWadirE78X7JKlWthsuz2tq5sjCpwzV143EDMSwbhhCMLM1nYtb2tN-Ipi_IoONC/exec"; 
+export const DIFFICULTY_COLORS: Record<string, string> = {
+  Easy: 'bg-emerald-100 text-emerald-700 border-emerald-200',
+  Medium: 'bg-amber-100 text-amber-700 border-amber-200',
+  Hard: 'bg-red-100 text-red-700 border-red-200',
+};
 
-export const EBOOK_DOWNLOAD_URL = "https://drive.google.com/uc?export=download&id=1gEDAwRbCQYDlvCaAhnB1hDouS6x6m8Lt";
+export const TREND_COLORS: Record<string, string> = {
+  Rising: 'text-emerald-600',
+  Stable: 'text-blue-600',
+  Declining: 'text-red-600',
+};
 
-export const FAQ_ITEMS = [
-  { q: "Do I need expensive supplements?", a: "No. This guide focuses on biological timing, light exposure, and hydration protocols using things you already have at home." },
-  { q: "How much time does it take daily?", a: "The protocols take less than 15 minutes total, integrated into your existing morning and evening routines." },
-  { q: "Is this a restrictive diet?", a: "Absolutely not. We focus on 'When' and 'How' you eat to support your gut-brain axis, not calorie counting." }
+export const INTENT_COLORS: Record<string, string> = {
+  Informational: 'bg-blue-100 text-blue-700',
+  Commercial: 'bg-purple-100 text-purple-700',
+  Transactional: 'bg-green-100 text-green-700',
+  Navigational: 'bg-orange-100 text-orange-700',
+};
+
+export const NICHE_SUGGESTIONS = [
+  'AI Tools for Productivity',
+  'Home Fitness Equipment',
+  'Personal Finance for Beginners',
+  'Sustainable Living Tips',
+  'Remote Work Best Practices',
+  'Healthy Meal Prep Ideas',
+  'Digital Marketing Strategies',
+  'Pet Care and Training',
+  'Travel on a Budget',
+  'DIY Home Improvement',
+  'Mental Health and Wellness',
+  'Cryptocurrency for Beginners',
 ];
 
-export const RECENT_SIGNUPS = [
-  "Sarah from New York", "Michael from London", "Emma from Sydney", "David from Austin", "Chloe from Toronto"
+export const BLOG_TEMPLATES = [
+  { name: 'How-To Guide', icon: '📋', description: 'Step-by-step instructional content' },
+  { name: 'Listicle', icon: '📝', description: 'Numbered list of items or tips' },
+  { name: 'Comparison', icon: '⚖️', description: 'Side-by-side product/service comparison' },
+  { name: 'Ultimate Guide', icon: '📚', description: 'Comprehensive resource on a topic' },
+  { name: 'Review', icon: '⭐', description: 'In-depth product or service review' },
+  { name: 'Case Study', icon: '🔍', description: 'Real-world example and analysis' },
 ];
 
-export const QUIZ_QUESTIONS = [
-  {
-    id: 1,
-    question: "Do you often wake up feeling like your body never truly rested?",
-    options: [
-      { label: "Every single morning", value: "always" },
-      { label: "A few times a week", value: "frequent" },
-      { label: "Rarely, I feel refreshed", value: "rare" },
-      { label: "I struggle to fall asleep", value: "insomnia" }
-    ]
-  },
-  {
-    id: 2,
-    question: "How does your body feel 30 minutes after a heavy meal?",
-    options: [
-      { label: "I feel heavy and foggy", value: "foggy" },
-      { label: "I get a sudden energy crash", value: "crash" },
-      { label: "Bloated and uncomfortable", value: "bloated" },
-      { label: "Energized and light", value: "good" }
-    ]
-  },
-  {
-    id: 3,
-    question: "Which 'Signal' is your body sending most often?",
-    options: [
-      { label: "Persistent headaches", value: "headache" },
-      { label: "Mid-afternoon brain fog", value: "fog" },
-      { label: "Erratic moods & stress", value: "stress" },
-      { label: "Lack of motivation", value: "motivation" }
-    ]
-  }
+export const CMS_OPTIONS = [
+  { name: 'WordPress', icon: 'W', description: 'Export as WordPress XML' },
+  { name: 'HTML', icon: '<>', description: 'Clean HTML with schema markup' },
+  { name: 'Markdown', icon: 'MD', description: 'Markdown format for any CMS' },
+  { name: 'JSON', icon: '{}', description: 'Structured JSON data' },
 ];
